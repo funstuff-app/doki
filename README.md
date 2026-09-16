@@ -1,6 +1,6 @@
 # <img src="packaging/icon/Doki.iconset/icon_128x128.png" alt="doki icon" width="52" /> doki
 
-**Feel your Dock.** When an app bounces for attention, doki taps your trackpad
+When an app bounces for attention, doki taps your trackpad
 in time with it, so the bounce lands in your finger instead of your peripheral
 vision.
 
